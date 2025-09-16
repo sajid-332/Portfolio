@@ -1,0 +1,285 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Sajid — Portfolio</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="nav">
+    <a href="#home" class="brand">Sajid Mahmud<span class="dot">.</span></a>
+    <nav class="nav-links">
+      <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#about"><i class="fa-solid fa-user"></i> About</a>
+      <a href="#skills"><i class="fa-solid fa-screwdriver-wrench"></i> Skills</a>
+      <a href="#projects"><i class="fa-solid fa-diagram-project"></i> Projects</a>
+      <a href="#contact"><i class="fa-solid fa-envelope-open-text"></i> Contact</a>
+    </nav>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <!-- floating logos (a little bigger) -->
+    <ul class="float-logos" aria-hidden="true">
+      <li class="c-badge">C</li>
+      <li class="cpp-badge">C++</li>
+      <li><i class="fa-brands fa-html5"></i></li>
+      <li><i class="fa-brands fa-css3-alt"></i></li>
+      <li><i class="fa-brands fa-java"></i></li>
+      <li><i class="fa-brands fa-python"></i></li>
+      <li><i class="fa-brands fa-js"></i></li>
+      <li><i class="fa-brands fa-openai"></i></li>
+    </ul>
+
+    <div class="hero-inner">
+      <!-- Avatar (hover pulse) -->
+      <div class="avatar" aria-label="Batman avatar" title="It's me 👋">
+        <span class="bat">🦇</span>
+      </div>
+
+      <!-- code-like bubble -->
+      <div class="code-card">
+        <!-- removed orange tab -->
+        <div class="clip"></div>
+        <pre>
+01 &lt; <span>Hello, I’m <b>Sajid</b></span> &gt;
+02 &lt; <span>I’m a <b>Computer Science & engineering student</b></span> &gt;
+03 &lt; <span>I love to design and develop <b>web sites</b></span> &gt;
+04 &lt; <span>I have a secret and that is — <b>I'm Batman</b> 🦇</span> &gt;
+        </pre>
+      </div>
+
+      <p class="sub">I also enjoy branding, clean UI, and building helpful tools.</p>
+    </div>
+
+    <a href="#about" class="scroll-cta"><strong>Read more</strong> <i class="fa-solid fa-arrow-down"></i></a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <h2>About <span class="accent">Me</span></h2>
+
+    <div class="about-grid">
+      <article class="about-card">
+        <h3>🔹Introduction</h3>
+        <p><b>Sajid</b> — an enthusiastic learner and aspiring software engineer who loves C++, Java, Python, and front-end design. Curious by nature, I enjoy solving problems, building projects, and learning how technology shapes the world.</p>
+      </article>
+
+      <article class="about-card">
+        <h3>🔹 Background</h3>
+        <p>
+          I am a student developer with hands-on practice in:
+          <br><br>
+          <b>C++</b>: algorithms, data structures, and console applications.<br>
+          <b>Python</b>: utilities, automation scripts, and information-gathering tools.<br>
+          <b>Web</b>: HTML, CSS, and JavaScript for clean front-end interfaces.<br>
+          <b>Java</b>: currently strengthening my backend development skills.<br>
+          <b>Cybersecurity</b>: exploring ethical hacking with Kali Linux, practicing with tools like theHarvester, Red Hawk, Sherlock, and learning information gathering.
+          <br><br>
+          This mix gives me exposure to both software engineering and security practices, which I aim to combine in my future career.
+        </p>
+      </article>
+
+      <article class="about-card">
+        <h3>🔹 Goal</h3>
+        <p>
+          My goal is to grow into a well-rounded software engineer and cybersecurity professional, capable of writing efficient algorithms (C++/Java), automating workflows with Python scripting, designing and deploying web applications, and understanding system security, vulnerabilities, and ethical hacking.
+          <br><br>
+          Long-term, I aim to contribute to real-world solutions in software engineering, ethical hacking, and secure application design.
+        </p>
+      </article>
+
+      <article class="about-card">
+        <h3>🔹 From me</h3>
+        <p>
+          I believe in writing clean, readable, and maintainable code; building user-friendly interfaces; and learning by doing with small projects, quick iterations and continuous improvement. Collaboration and teamwork matter to me, and I value feedback and mentorship. My portfolio reflects not just what I’ve learned, but how I keep growing.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+    <h2><i class="fa-solid fa-screwdriver-wrench"></i> Skills &amp; <span class="accent">Proficiency</span></h2>
+
+    <ul class="skill-list">
+      <li>
+        <div class="label"><span class="badge c">C</span><span>C</span></div>
+        <div class="bar"><span style="--val:75%; --col:#2a6fdb;"></span></div>
+      </li>
+      <li>
+        <div class="label"><span class="badge cpp">C++</span><span>C++</span></div>
+        <div class="bar"><span style="--val:80%; --col:#00599c;"></span></div>
+      </li>
+      <li>
+        <div class="label"><i class="fa-brands fa-java icon java"></i><span>Java</span></div>
+        <div class="bar"><span style="--val:55%; --col:#ea2d2e;"></span></div>
+      </li>
+      <li>
+        <div class="label"><i class="fa-brands fa-python icon py"></i><span>Python</span></div>
+        <div class="bar"><span style="--val:70%; --col:#ffdf5a;"></span></div>
+      </li>
+      <li>
+        <div class="label"><i class="fa-brands fa-html5 icon html"></i><span>HTML</span></div>
+        <div class="bar"><span style="--val:70%; --col:#f16529;"></span></div>
+      </li>
+      <li>
+        <div class="label"><i class="fa-brands fa-css3-alt icon css"></i><span>CSS</span></div>
+        <div class="bar"><span style="--val:70%; --col:#2965f1;"></span></div>
+      </li>
+      <li>
+        <div class="label"><i class="fa-brands fa-js icon js"></i><span>JavaScript</span></div>
+        <div class="bar"><span style="--val:60%; --col:#f7df1e;"></span></div>
+      </li>
+      <li>
+        <div class="label"><span class="badge flask"><i class="fa-solid fa-flask"></i></span><span>Flask</span></div>
+        <div class="bar"><span style="--val:34%; --col:#111;"></span></div>
+      </li>
+      <li>
+        <div class="label"><span class="badge mysql">MySQL</span><span>MySQL</span></div>
+        <div class="bar"><span style="--val:70%; --col:#00758f;"></span></div>
+      </li>
+
+      <!-- new ones -->
+      <li>
+        <div class="label"><i class="fa-solid fa-shield-halved icon sec"></i><span>Cybersecurity</span></div>
+        <div class="bar"><span style="--val:25%; --col:#7c3aed;"></span></div>
+      </li>
+      <li>
+        <div class="label"><i class="fa-brands fa-linux icon kali"></i><span>Kali Linux</span></div>
+        <div class="bar"><span style="--val:30%; --col:#0ea5e9;"></span></div>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <h2><i class="fa-solid fa-diagram-project"></i> Projects <span class="accent">Showcase</span></h2>
+
+    <div class="proj-grid">
+      <!-- Card 1 -->
+      <article class="proj-card">
+        <div class="proj-thumb" style="background-image:url('https://www.nicholasair.com/assets/img/nicholas-air-logo-og.png');"></div>
+        <div class="proj-body">
+          <h3>Airline Management System (C++)</h3>
+          <p>
+            Console-based system to manage flights, customers and bookings.
+            Implements basic authentication and file handling for persistence.
+            Built with procedural + OOP-style C++ to practice structures and menus.
+          </p>
+          <div class="stack">
+            <span>C++</span><span>File I/O</span><span>OOP</span>
+          </div>
+        </div>
+        <div class="proj-actions">
+          <a class="icon-btn big" href="https://github.com/sajid-332/Airline-Management-System" target="_blank" title="GitHub Repo">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="proj-card">
+        <div class="proj-thumb" style="background-image:url('https://tse1.mm.bing.net/th/id/OIP.sZpFzee1sy37-_mMY1t92AHaDm?r=0&w=2000&h=972&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
+        <div class="proj-body">
+          <h3>Amazon Website Clone (HTML &amp; CSS)</h3>
+          <p>
+            Front-end clone of Amazon’s homepage: sticky header, sub-nav, product
+            carousels and multi-column footer. Focus on responsive layout using
+            Flexbox &amp; Grid with clean, componentized CSS.
+          </p>
+          <div class="stack">
+            <span>HTML5</span><span>CSS3</span><span>Responsive</span>
+          </div>
+        </div>
+        <div class="proj-actions">
+          <a class="icon-btn big" href="https://github.com/sajid-332/AMAZON-CLONE" target="_blank" title="GitHub Repo">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="proj-card">
+        <div class="proj-thumb" style="background-image:url('https://www.shutterstock.com/image-vector/rock-paper-scissors-icon-set-260nw-1877877937.jpg');"></div>
+        <div class="proj-body">
+          <h3>Rock-Paper-Scissors Game</h3>
+          <p>
+            Simple terminal game vs computer with random choice generator and
+            score keeping—an exercise in Python I/O, conditions and loops.
+          </p>
+          <div class="stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+        <div class="proj-actions">
+          <a class="icon-btn big" href="https://github.com/sajid-332/ROCK-PAPER-SEISSOR" target="_blank" title="GitHub Repo">
+            <i class="fa-brands fa-github"></i>
+          </a>
+        </div>
+      </article>
+    </div>
+
+    <div class="more-wrap">
+      <a href="#contact" class="btn-more">See more <i class="fa-solid fa-arrow-right-long"></i></a>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <h2><i class="fa-solid fa-envelope-open-text"></i> Contact <span class="accent">Me</span></h2>
+    <div class="contact-grid">
+      <a class="contact-card" href="mailto:sajidmahmud@gmail.com" target="_blank">
+        <i class="fa-solid fa-envelope"></i>
+        <div>
+          <h4>Gmail</h4>
+          <p>sajidmahmud000789@gmail.com</p>
+        </div>
+      </a>
+
+      <a class="contact-card" href="https://wa.me/88017706197##" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+        <div>
+          <h4>WhatsApp</h4>
+          <p>01770-6197**</p>
+        </div>
+      </a>
+
+      <a class="contact-card" href="https://github.com/sajid-332" target="_blank">
+        <i class="fa-brands fa-github"></i>
+        <div>
+          <h4>GitHub</h4>
+          <p>github.com/sajid-332</p>
+        </div>
+      </a>
+
+      <a class="contact-card" href="#" title="LinkedIn link coming soon">
+        <i class="fa-brands fa-linkedin"></i>
+        <div>
+          <h4>LinkedIn</h4>
+          <p>Coming soon</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="yr"></span> Sajid. Built with HTML &amp; CSS.</p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
