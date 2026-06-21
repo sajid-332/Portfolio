@@ -1,10 +1,19 @@
 <!-- index.html -->
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="description" content="Portfolio of Sajid Mahmud, a Computer Science and Engineering student interested in software engineering, web development, and cybersecurity."/>
   <title>Sajid — Portfolio</title>
+
+  <script>
+    (function () {
+      const savedTheme = localStorage.getItem("portfolio-theme");
+      const theme = savedTheme === "dark" ? "dark" : "light";
+      document.documentElement.setAttribute("data-theme", theme);
+    })();
+  </script>
 
   <!-- Font Awesome -->
   <link rel="stylesheet"
@@ -19,6 +28,14 @@
   <!-- ================= NAVBAR ================= -->
   <header class="nav">
     <a href="#home" class="brand">Sajid Mahmud<span class="dot">.</span></a>
+
+    <!-- Batman theme toggle -->
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+      <svg class="bat-icon" viewBox="0 0 512 256" aria-hidden="true">
+        <path d="M256 39c17 33 35 49 57 49 20 0 35-12 45-34 17 36 45 59 95 59-28 16-48 38-61 70-33-23-70-30-111-20-10 3-18 16-25 40-7-24-15-37-25-40-41-10-78-3-111 20-13-32-33-54-61-70 50 0 78-23 95-59 10 22 25 34 45 34 22 0 40-16 57-49Z"/>
+      </svg>
+    </button>
+
     <nav class="nav-links">
       <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
       <a href="#about"><i class="fa-solid fa-user"></i> About</a>
@@ -30,31 +47,28 @@
 
   <!-- ================= HERO ================= -->
   <section id="home" class="hero">
-    <!-- floating logos (a little bigger) -->
     <ul class="float-logos" aria-hidden="true">
-      <li class="c-badge">C</li>
-      <li class="cpp-badge">C++</li>
-      <li><i class="fa-brands fa-html5"></i></li>
-      <li><i class="fa-brands fa-css3-alt"></i></li>
-      <li><i class="fa-brands fa-java"></i></li>
-      <li><i class="fa-brands fa-python"></i></li>
-      <li><i class="fa-brands fa-js"></i></li>
-      <li><i class="fa-brands fa-openai"></i></li>
-    </ul>
+  <li class="c-badge">C</li>
+  <li class="cpp-badge">C++</li>
+  <li class="cs-badge">C#</li>
+  <li><i class="fa-brands fa-html5"></i></li>
+  <li><i class="fa-brands fa-css3-alt"></i></li>
+  <li><i class="fa-brands fa-java"></i></li>
+  <li><i class="fa-brands fa-python"></i></li>
+  <li><i class="fa-brands fa-js"></i></li>
+  <li><i class="fa-brands fa-openai"></i></li>
+</ul>
 
     <div class="hero-inner">
-      <!-- Avatar (hover pulse) -->
       <div class="avatar" aria-label="Batman avatar" title="It's me 👋">
         <span class="bat">🦇</span>
       </div>
 
-      <!-- code-like bubble -->
       <div class="code-card">
-        <!-- removed orange tab -->
         <div class="clip"></div>
         <pre>
 01 &lt; <span>Hello, I’m <b>Sajid</b></span> &gt;
-02 &lt; <span>I’m a <b>Computer Science & engineering student</b></span> &gt;
+02 &lt; <span>I’m a <b>Computer Science &amp; engineering student</b></span> &gt;
 03 &lt; <span>I love to design and develop <b>web sites</b></span> &gt;
 04 &lt; <span>I have a secret and that is — <b>I'm Batman</b> 🦇</span> &gt;
         </pre>
@@ -110,65 +124,157 @@
   </section>
 
   <!-- ================= SKILLS ================= -->
-  <section id="skills" class="section">
-    <h2><i class="fa-solid fa-screwdriver-wrench"></i> Skills &amp; <span class="accent">Proficiency</span></h2>
+<section id="skills" class="section skills-section">
+  <h2><i class="fa-solid fa-screwdriver-wrench"></i> Skills &amp; <span class="accent">Tech Experience</span></h2>
 
-    <ul class="skill-list">
-      <li>
-        <div class="label"><span class="badge c">C</span><span>C</span></div>
-        <div class="bar"><span style="--val:75%; --col:#2a6fdb;"></span></div>
-      </li>
-      <li>
-        <div class="label"><span class="badge cpp">C++</span><span>C++</span></div>
-        <div class="bar"><span style="--val:80%; --col:#00599c;"></span></div>
-      </li>
-      <li>
-        <div class="label"><i class="fa-brands fa-java icon java"></i><span>Java</span></div>
-        <div class="bar"><span style="--val:55%; --col:#ea2d2e;"></span></div>
-      </li>
-      <li>
-        <div class="label"><i class="fa-brands fa-python icon py"></i><span>Python</span></div>
-        <div class="bar"><span style="--val:70%; --col:#ffdf5a;"></span></div>
-      </li>
-      <li>
-        <div class="label"><i class="fa-brands fa-html5 icon html"></i><span>HTML</span></div>
-        <div class="bar"><span style="--val:70%; --col:#f16529;"></span></div>
-      </li>
-      <li>
-        <div class="label"><i class="fa-brands fa-css3-alt icon css"></i><span>CSS</span></div>
-        <div class="bar"><span style="--val:70%; --col:#2965f1;"></span></div>
-      </li>
-      <li>
-        <div class="label"><i class="fa-brands fa-js icon js"></i><span>JavaScript</span></div>
-        <div class="bar"><span style="--val:60%; --col:#f7df1e;"></span></div>
-      </li>
-      <li>
-        <div class="label"><span class="badge flask"><i class="fa-solid fa-flask"></i></span><span>Flask</span></div>
-        <div class="bar"><span style="--val:34%; --col:#111;"></span></div>
-      </li>
-      <li>
-        <div class="label"><span class="badge mysql">MySQL</span><span>MySQL</span></div>
-        <div class="bar"><span style="--val:70%; --col:#00758f;"></span></div>
-      </li>
+  <!-- Languages -->
+  <div class="tech-group">
+    <h3>Languages</h3>
 
-      <!-- new ones -->
-      <li>
-        <div class="label"><i class="fa-solid fa-shield-halved icon sec"></i><span>Cybersecurity</span></div>
-        <div class="bar"><span style="--val:25%; --col:#7c3aed;"></span></div>
-      </li>
-      <li>
-        <div class="label"><i class="fa-brands fa-linux icon kali"></i><span>Kali Linux</span></div>
-        <div class="bar"><span style="--val:30%; --col:#0ea5e9;"></span></div>
-      </li>
-    </ul>
-  </section>
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C logo">
+        <span>C</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ logo">
+        <span>C++</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java logo">
+        <span>Java</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo">
+        <span>JavaScript</span>
+      </div>
+
+      <div class="tech-card">
+        <i class="fa-solid fa-database tech-icon sql-icon"></i>
+        <span>SQL</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python logo">
+        <span>Python</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C# logo">
+        <span>C#</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Frontend -->
+  <div class="tech-group">
+    <h3>Frontend</h3>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img class="tech-img invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js logo">
+        <span>Next.js</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React logo">
+        <span>React</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React Native logo">
+        <span>React Native</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="Vite logo">
+        <span>Vite</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma logo">
+        <span>Figma</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS logo">
+        <span>Tailwind CSS</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Backend -->
+  <div class="tech-group">
+    <h3>Backend</h3>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js logo">
+        <span>Node.js</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Database -->
+  <div class="tech-group">
+    <h3>Database</h3>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL logo">
+        <span>MySQL</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB logo">
+        <span>MongoDB</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Other -->
+  <div class="tech-group">
+    <h3>Other</h3>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img class="tech-img invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt="Flask logo">
+        <span>Flask</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Kali Linux logo">
+        <span>Kali Linux</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Entertainment -->
+  <div class="tech-group">
+    <h3>Entertainment</h3>
+
+    <div class="tech-grid">
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" alt="ESP32 logo">
+        <span>ESP32</span>
+      </div>
+
+      <div class="tech-card">
+        <img class="tech-img" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino logo">
+        <span>Arduino</span>
+      </div>
+    </div>
+  </div>
+</section>
 
   <!-- ================= PROJECTS ================= -->
   <section id="projects" class="section">
     <h2><i class="fa-solid fa-diagram-project"></i> Projects <span class="accent">Showcase</span></h2>
 
     <div class="proj-grid">
-      <!-- Card 1 -->
       <article class="proj-card">
         <div class="proj-thumb" style="background-image:url('https://www.nicholasair.com/assets/img/nicholas-air-logo-og.png');"></div>
         <div class="proj-body">
@@ -183,13 +289,12 @@
           </div>
         </div>
         <div class="proj-actions">
-          <a class="icon-btn big" href="https://github.com/sajid-332/Airline-Management-System" target="_blank" title="GitHub Repo">
+          <a class="icon-btn big" href="https://github.com/sajid-332/Airline-Management-System" target="_blank" rel="noopener" title="GitHub Repo">
             <i class="fa-brands fa-github"></i>
           </a>
         </div>
       </article>
 
-      <!-- Card 2 -->
       <article class="proj-card">
         <div class="proj-thumb" style="background-image:url('https://tse1.mm.bing.net/th/id/OIP.sZpFzee1sy37-_mMY1t92AHaDm?r=0&w=2000&h=972&rs=1&pid=ImgDetMain&o=7&rm=3');"></div>
         <div class="proj-body">
@@ -204,27 +309,26 @@
           </div>
         </div>
         <div class="proj-actions">
-          <a class="icon-btn big" href="https://github.com/sajid-332/AMAZON-CLONE" target="_blank" title="GitHub Repo">
+          <a class="icon-btn big" href="https://github.com/sajid-332/AMAZON-CLONE" target="_blank" rel="noopener" title="GitHub Repo">
             <i class="fa-brands fa-github"></i>
           </a>
         </div>
       </article>
 
-      <!-- Card 3 -->
       <article class="proj-card">
         <div class="proj-thumb" style="background-image:url('https://www.shutterstock.com/image-vector/rock-paper-scissors-icon-set-260nw-1877877937.jpg');"></div>
         <div class="proj-body">
           <h3>Rock-Paper-Scissors Game</h3>
           <p>
-            Simple terminal game vs computer with random choice generator and
-            score keeping—an exercise in Python I/O, conditions and loops.
+            Interactive browser game vs computer with random choice generator and
+            score keeping—an exercise in JavaScript logic, DOM updates and events.
           </p>
           <div class="stack">
             <span>HTML</span><span>CSS</span><span>JavaScript</span>
           </div>
         </div>
         <div class="proj-actions">
-          <a class="icon-btn big" href="https://github.com/sajid-332/ROCK-PAPER-SEISSOR" target="_blank" title="GitHub Repo">
+          <a class="icon-btn big" href="https://github.com/sajid-332/ROCK-PAPER-SEISSOR" target="_blank" rel="noopener" title="GitHub Repo">
             <i class="fa-brands fa-github"></i>
           </a>
         </div>
@@ -240,7 +344,7 @@
   <section id="contact" class="section">
     <h2><i class="fa-solid fa-envelope-open-text"></i> Contact <span class="accent">Me</span></h2>
     <div class="contact-grid">
-      <a class="contact-card" href="mailto:sajidmahmud@gmail.com" target="_blank">
+      <a class="contact-card" href="mailto:sajidmahmud000789@gmail.com" target="_blank" rel="noopener">
         <i class="fa-solid fa-envelope"></i>
         <div>
           <h4>Gmail</h4>
@@ -248,7 +352,7 @@
         </div>
       </a>
 
-      <a class="contact-card" href="https://wa.me/88017706197##" target="_blank">
+      <a class="contact-card" href="#" title="Add full WhatsApp number here">
         <i class="fa-brands fa-whatsapp"></i>
         <div>
           <h4>WhatsApp</h4>
@@ -256,7 +360,7 @@
         </div>
       </a>
 
-      <a class="contact-card" href="https://github.com/sajid-332" target="_blank">
+      <a class="contact-card" href="https://github.com/sajid-332" target="_blank" rel="noopener">
         <i class="fa-brands fa-github"></i>
         <div>
           <h4>GitHub</h4>
@@ -279,7 +383,29 @@
   </footer>
 
   <script>
-    document.getElementById('yr').textContent = new Date().getFullYear();
+    const year = document.getElementById("yr");
+    const themeToggle = document.getElementById("themeToggle");
+    const root = document.documentElement;
+
+    year.textContent = new Date().getFullYear();
+
+    function updateThemeButton(theme) {
+      const isDark = theme === "dark";
+      themeToggle.setAttribute("aria-pressed", String(isDark));
+      themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+      themeToggle.title = isDark ? "Light mode" : "Dark mode";
+    }
+
+    updateThemeButton(root.getAttribute("data-theme"));
+
+    themeToggle.addEventListener("click", () => {
+      const currentTheme = root.getAttribute("data-theme");
+      const nextTheme = currentTheme === "dark" ? "light" : "dark";
+
+      root.setAttribute("data-theme", nextTheme);
+      localStorage.setItem("portfolio-theme", nextTheme);
+      updateThemeButton(nextTheme);
+    });
   </script>
 </body>
 </html>
