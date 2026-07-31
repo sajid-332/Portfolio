@@ -85,7 +85,7 @@ button{
 /* Batman toggle positioned exactly in the navbar middle */
 .theme-toggle{
   position:absolute;
-  left:50%;
+  left:44%;
   top:50%;
   transform:translate(-50%,-50%);
   width:70px;
@@ -680,6 +680,50 @@ html[data-theme="dark"] .icon-btn:hover{
 .btn-more:hover{
   transform:translateY(-2px);
   box-shadow:var(--strong-shadow);
+}
+
+/* -- See More GitHub Button -- */
+.see-more-btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  padding:14px 28px;
+  border:1px solid var(--ring);
+  border-radius:999px;
+  background:var(--card);
+  color:var(--text);
+  text-decoration:none;
+  font-size:18px;
+  font-weight:800;
+  box-shadow:var(--shadow);
+  transition:
+    transform .18s ease,
+    box-shadow .18s ease,
+    background-color .25s ease,
+    border-color .25s ease,
+    color .25s ease;
+}
+
+.see-more-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:var(--strong-shadow);
+}
+
+.see-more-btn i{
+  font-size:17px;
+  transition:transform .18s ease;
+}
+
+.see-more-btn:hover i{
+  transform:translateX(3px);
+}
+
+html[data-theme="dark"] .see-more-btn:hover{
+  border-color:rgba(255,122,24,.45);
+  box-shadow:
+    0 0 24px rgba(255,122,24,.18),
+    var(--strong-shadow);
 }
 
 /* -- Contact -- */
